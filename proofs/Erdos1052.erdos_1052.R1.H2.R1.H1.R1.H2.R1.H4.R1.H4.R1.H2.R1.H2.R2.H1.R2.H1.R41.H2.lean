@@ -1,12 +1,12 @@
 import OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R1_H2_R2_H1_R2_H1_R41
 import Mathlib
 
--- Step Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R2.H1.R41.H3: hypothesis H3 of reduction Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R2.H1.R41
+-- Step Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R2.H1.R41.H2: hypothesis H2 of reduction Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R2.H1.R41
 -- Credit: @Greenwoodyy
 -- The unitary-divisor lemmas mem_udiv .. two_dvd are copied from the merged proof
 -- proofs/Erdos1052.erdos_1052.R11.H1.lean (which credits the merged reduction Erdos1052.erdos_1052.R2).
 
-namespace OMA.W2_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R1_H2_R2_H1_R2_H1_R41_H3
+namespace OMA.W2_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R1_H2_R2_H1_R2_H1_R41_H2
 
 -- Membership in the set of all unitary divisors of n (n itself included).
 theorem mem_udiv {n d : ℕ} :
@@ -450,6 +450,6 @@ theorem hbig : ∀ n P : ℕ, Erdos1052.IsUnitaryPerfect n → P ∈ n.primeFact
         omega
 
 
-end OMA.W2_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R1_H2_R2_H1_R2_H1_R41_H3
+end OMA.W2_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R1_H2_R2_H1_R2_H1_R41_H2
 
-theorem OMA.solution : OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R1_H2_R2_H1_R2_H1_R41.H3 := OMA.W2_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R1_H2_R2_H1_R2_H1_R41_H3.hbig
+theorem OMA.solution : OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R1_H2_R2_H1_R2_H1_R41.H2 := OMA.W2_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R1_H2_R2_H1_R2_H1_R41_H2.hpow2
